@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "nameZh": "短足收弓保持",
+    "summaryZh": "激活足内在肌群，提升足弓控制与脚踝稳定，是足踝强化的基础动作。",
+    "instructionsZh": [
+      "赤脚站立，脚掌均匀贴地。",
+      "轻轻把前脚掌向脚跟方向收缩，建立足弓，不要蜷趾。",
+      "保持足弓高度 10 到 20 秒，换脚重复。"
+    ],
+    "exerciseType": "rehab",
+    "difficulty": "beginner",
+    "isActive": true,
+    "bodyRegions": [
+      "脚踝",
+      "足部",
+      "小腿"
+    ],
+    "trainingGoals": [
+      "稳定性",
+      "平衡",
+      "康复辅助"
+    ],
+    "primaryMuscles": [
+      "足内在肌",
+      "胫后肌"
+    ],
+    "secondaryMuscles": [
+      "比目鱼肌"
+    ],
+    "equipment": [
+      "无器械"
+    ],
+    "images": [
+      {
+        "imageUrl": "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1200&q=80",
+      }
+    ],
+    "relationships": [
+    ]
+  }
+]

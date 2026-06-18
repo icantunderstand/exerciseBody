@@ -1,0 +1,36 @@
+{
+  "name": "strength-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "vitest run",
+    "db:init": "tsx scripts/init-db.ts",
+    "db:seed": "tsx scripts/seed-local.ts",
+    "import:wger": "tsx scripts/import-wger.ts",
+    "images:enrich": "tsx scripts/enrich-images.ts"
+  },
+  "dependencies": {
+    "next": "16.2.9",
+    "pg": "^8.21.0",
+    "pgvector": "^0.3.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/pg": "^8.20.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitest/coverage-v8": "^4.1.9",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.9",
+    "tsx": "^4.22.4",
+    "typescript": "^5",
+    "vitest": "^4.1.9"
+  }
+}
